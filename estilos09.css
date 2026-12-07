@@ -1,0 +1,204 @@
+/* Estructura generada para: .plantapixi>.C$*18>.R$*19 */
+.plantapixi {
+  display: flex;
+  width: fit-content;
+}
+
+.plantapixi > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.plantapixi > div > div {
+  width: 10px; /* Tamaño de cada píxel */
+  height: 10px;
+}
+
+.plantapixi .C2 .R3 { background-color: rgba(52, 52, 52, 1); }
+.plantapixi .C3 .R2 { background-color: rgba(47, 47, 47, 1); }
+.plantapixi .C3 .R3 { background-color: rgba(230, 230, 230, 1); }
+.plantapixi .C3 .R4 { background-color: rgba(53, 53, 53, 1); }
+.plantapixi .C3 .R8 { background-color: rgba(14, 0, 0, 1); }
+.plantapixi .C3 .R9 { background-color: rgba(15, 0, 0, 1); }
+.plantapixi .C3 .R15 { background-color: rgba(0, 9, 3, 1); }
+.plantapixi .C3 .R16 { background-color: rgba(46, 48, 46, 1); }
+.plantapixi .C4 .R2 { background-color: rgba(51, 51, 51, 1); }
+.plantapixi .C4 .R3 { background-color: rgba(225, 225, 225, 1); }
+.plantapixi .C4 .R4 { background-color: rgba(230, 230, 230, 1); }
+.plantapixi .C4 .R5 { background-color: rgba(27, 27, 27, 1); }
+.plantapixi .C4 .R7 { background-color: rgba(22, 16, 16, 1); }
+.plantapixi .C4 .R8 { background-color: rgba(180, 47, 46, 1); }
+.plantapixi .C4 .R9 { background-color: rgba(181, 40, 39, 1); }
+.plantapixi .C4 .R10 { background-color: rgba(9, 1, 1, 1); }
+.plantapixi .C4 .R11 { background-color: rgba(15, 5, 5, 1); }
+.plantapixi .C4 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C4 .R15 { background-color: rgba(13, 125, 66, 1); }
+.plantapixi .C4 .R16 { background-color: rgba(13, 124, 65, 1); }
+.plantapixi .C4 .R17 { background-color: rgba(41, 41, 41, 1); }
+.plantapixi .C5 .R3 { background-color: rgba(55, 55, 55, 1); }
+.plantapixi .C5 .R4 { background-color: rgba(227, 227, 227, 1); }
+.plantapixi .C5 .R5 { background-color: rgba(233, 233, 233, 1); }
+.plantapixi .C5 .R6 { background-color: rgba(41, 41, 41, 1); }
+.plantapixi .C5 .R7 { background-color: rgba(177, 38, 37, 1); }
+.plantapixi .C5 .R8 { background-color: rgba(236, 234, 234, 1); }
+.plantapixi .C5 .R9 { background-color: rgba(183, 42, 41, 1); }
+.plantapixi .C5 .R10 { background-color: rgba(181, 54, 53, 1); }
+.plantapixi .C5 .R11 { background-color: rgba(183, 40, 39, 1); }
+.plantapixi .C5 .R12 { background-color: rgba(0, 0, 0, 1); }
+.plantapixi .C5 .R14 { background-color: rgba(0, 7, 3, 1); }
+.plantapixi .C5 .R15 { background-color: rgba(13, 127, 67, 1); }
+.plantapixi .C5 .R16 { background-color: rgba(13, 125, 66, 1); }
+.plantapixi .C5 .R17 { background-color: rgba(42, 42, 42, 1); }
+.plantapixi .C6 .R4 { background-color: rgba(59, 59, 59, 1); }
+.plantapixi .C6 .R5 { background-color: rgba(227, 227, 227, 1); }
+.plantapixi .C6 .R6 { background-color: rgba(237, 237, 237, 1); }
+.plantapixi .C6 .R7 { background-color: rgba(42, 42, 42, 1); }
+.plantapixi .C6 .R8 { background-color: rgba(179, 39, 38, 1); }
+.plantapixi .C6 .R9 { background-color: rgba(183, 40, 39, 1); }
+.plantapixi .C6 .R10 { background-color: rgba(234, 235, 235, 1); }
+.plantapixi .C6 .R11 { background-color: rgba(183, 39, 39, 1); }
+.plantapixi .C6 .R12 { background-color: rgba(25, 0, 0, 1); }
+.plantapixi .C6 .R14 { background-color: rgba(1, 7, 3, 1); }
+.plantapixi .C6 .R15 { background-color: rgba(13, 127, 67, 1); }
+.plantapixi .C6 .R16 { background-color: rgba(13, 123, 65, 1); }
+.plantapixi .C6 .R17 { background-color: rgba(42, 42, 42, 1); }
+.plantapixi .C7 .R5 { background-color: rgba(31, 31, 31, 1); }
+.plantapixi .C7 .R6 { background-color: rgba(229, 229, 229, 1); }
+.plantapixi .C7 .R7 { background-color: rgba(230, 230, 230, 1); }
+.plantapixi .C7 .R8 { background-color: rgba(21, 21, 21, 1); }
+.plantapixi .C7 .R9 { background-color: rgba(178, 38, 37, 1); }
+.plantapixi .C7 .R10 { background-color: rgba(230, 229, 229, 1); }
+.plantapixi .C7 .R11 { background-color: rgba(182, 39, 38, 1); }
+.plantapixi .C7 .R12 { background-color: rgba(179, 39, 39, 1); }
+.plantapixi .C7 .R13 { background-color: rgba(16, 2, 2, 1); }
+.plantapixi .C7 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C7 .R15 { background-color: rgba(12, 122, 64, 1); }
+.plantapixi .C7 .R16 { background-color: rgba(1, 10, 3, 1); }
+.plantapixi .C7 .R17 { background-color: rgba(41, 44, 42, 1); }
+.plantapixi .C8 .R6 { background-color: rgba(46, 46, 46, 1); }
+.plantapixi .C8 .R7 { background-color: rgba(228, 228, 228, 1); }
+.plantapixi .C8 .R8 { background-color: rgba(235, 235, 235, 1); }
+.plantapixi .C8 .R9 { background-color: rgba(41, 42, 42, 1); }
+.plantapixi .C8 .R10 { background-color: rgba(176, 39, 38, 1); }
+.plantapixi .C8 .R11 { background-color: rgba(182, 40, 39, 1); }
+.plantapixi .C8 .R12 { background-color: rgba(182, 58, 57, 1); }
+.plantapixi .C8 .R13 { background-color: rgba(178, 39, 38, 1); }
+.plantapixi .C8 .R14 { background-color: rgba(0, 0, 0, 1); }
+.plantapixi .C8 .R15 { background-color: rgba(1, 22, 8, 1); }
+.plantapixi .C8 .R16 { background-color: rgba(13, 126, 67, 1); }
+.plantapixi .C8 .R17 { background-color: rgba(13, 124, 65, 1); }
+.plantapixi .C8 .R18 { background-color: rgba(46, 46, 46, 1); }
+.plantapixi .C9 .R7 { background-color: rgba(14, 14, 14, 1); }
+.plantapixi .C9 .R8 { background-color: rgba(235, 235, 235, 1); }
+.plantapixi .C9 .R9 { background-color: rgba(238, 238, 238, 1); }
+.plantapixi .C9 .R10 { background-color: rgba(0, 0, 0, 1); }
+.plantapixi .C9 .R11 { background-color: rgba(183, 42, 41, 1); }
+.plantapixi .C9 .R12 { background-color: rgba(234, 231, 231, 1); }
+.plantapixi .C9 .R13 { background-color: rgba(179, 38, 37, 1); }
+.plantapixi .C9 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C9 .R15 { background-color: rgba(14, 126, 67, 1); }
+.plantapixi .C9 .R16 { background-color: rgba(14, 127, 67, 1); }
+.plantapixi .C9 .R17 { background-color: rgba(13, 124, 65, 1); }
+.plantapixi .C9 .R18 { background-color: rgba(46, 46, 46, 1); }
+.plantapixi .C10 .R7 { background-color: rgba(33, 33, 33, 1); }
+.plantapixi .C10 .R8 { background-color: rgba(233, 233, 233, 1); }
+.plantapixi .C10 .R9 { background-color: rgba(232, 232, 232, 1); }
+.plantapixi .C10 .R10 { background-color: rgba(20, 0, 0, 1); }
+.plantapixi .C10 .R11 { background-color: rgba(181, 40, 39, 1); }
+.plantapixi .C10 .R12 { background-color: rgba(180, 40, 39, 1); }
+.plantapixi .C10 .R13 { background-color: rgba(177, 39, 38, 1); }
+.plantapixi .C10 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C10 .R15 { background-color: rgba(13, 123, 65, 1); }
+.plantapixi .C10 .R16 { background-color: rgba(13, 126, 66, 1); }
+.plantapixi .C10 .R17 { background-color: rgba(13, 123, 65, 1); }
+.plantapixi .C10 .R18 { background-color: rgba(46, 46, 46, 1); }
+.plantapixi .C11 .R6 { background-color: rgba(50, 50, 50, 1); }
+.plantapixi .C11 .R7 { background-color: rgba(230, 230, 230, 1); }
+.plantapixi .C11 .R8 { background-color: rgba(229, 229, 229, 1); }
+.plantapixi .C11 .R9 { background-color: rgba(35, 7, 7, 1); }
+.plantapixi .C11 .R10 { background-color: rgba(178, 39, 38, 1); }
+.plantapixi .C11 .R11 { background-color: rgba(183, 61, 61, 1); }
+.plantapixi .C11 .R12 { background-color: rgba(179, 40, 39, 1); }
+.plantapixi .C11 .R13 { background-color: rgba(173, 38, 37, 1); }
+.plantapixi .C11 .R14 { background-color: rgba(0, 0, 0, 1); }
+.plantapixi .C11 .R15 { background-color: rgba(1, 24, 9, 1); }
+.plantapixi .C11 .R16 { background-color: rgba(13, 123, 65, 1); }
+.plantapixi .C11 .R17 { background-color: rgba(14, 121, 64, 1); }
+.plantapixi .C11 .R18 { background-color: rgba(64, 64, 64, 1); }
+.plantapixi .C12 .R5 { background-color: rgba(62, 62, 62, 1); }
+.plantapixi .C12 .R6 { background-color: rgba(235, 235, 235, 1); }
+.plantapixi .C12 .R7 { background-color: rgba(227, 227, 227, 1); }
+.plantapixi .C12 .R8 { background-color: rgba(43, 0, 0, 1); }
+.plantapixi .C12 .R9 { background-color: rgba(182, 40, 39, 1); }
+.plantapixi .C12 .R10 { background-color: rgba(179, 39, 38, 1); }
+.plantapixi .C12 .R11 { background-color: rgba(235, 232, 232, 1); }
+.plantapixi .C12 .R12 { background-color: rgba(176, 39, 38, 1); }
+.plantapixi .C12 .R13 { background-color: rgba(60, 60, 60, 1); }
+.plantapixi .C12 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C12 .R15 { background-color: rgba(13, 125, 66, 1); }
+.plantapixi .C12 .R16 { background-color: rgba(1, 28, 10, 1); }
+.plantapixi .C12 .R17 { background-color: rgba(42, 42, 42, 1); }
+.plantapixi .C13 .R4 { background-color: rgba(60, 60, 60, 1); }
+.plantapixi .C13 .R5 { background-color: rgba(227, 227, 227, 1); }
+.plantapixi .C13 .R6 { background-color: rgba(229, 230, 230, 1); }
+.plantapixi .C13 .R7 { background-color: rgba(36, 17, 17, 1); }
+.plantapixi .C13 .R8 { background-color: rgba(180, 57, 57, 1); }
+.plantapixi .C13 .R9 { background-color: rgba(182, 58, 57, 1); }
+.plantapixi .C13 .R10 { background-color: rgba(177, 39, 38, 1); }
+.plantapixi .C13 .R11 { background-color: rgba(180, 40, 39, 1); }
+.plantapixi .C13 .R12 { background-color: rgba(0, 0, 0, 1); }
+.plantapixi .C13 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C13 .R15 { background-color: rgba(13, 125, 66, 1); }
+.plantapixi .C13 .R16 { background-color: rgba(13, 123, 65, 1); }
+.plantapixi .C13 .R17 { background-color: rgba(41, 41, 41, 1); }
+.plantapixi .C14 .R3 { background-color: rgba(64, 64, 64, 1); }
+.plantapixi .C14 .R4 { background-color: rgba(226, 226, 226, 1); }
+.plantapixi .C14 .R5 { background-color: rgba(224, 224, 224, 1); }
+.plantapixi .C14 .R6 { background-color: rgba(54, 54, 54, 1); }
+.plantapixi .C14 .R7 { background-color: rgba(172, 37, 36, 1); }
+.plantapixi .C14 .R8 { background-color: rgba(231, 227, 227, 1); }
+.plantapixi .C14 .R9 { background-color: rgba(233, 230, 230, 1); }
+.plantapixi .C14 .R10 { background-color: rgba(172, 37, 36, 1); }
+.plantapixi .C14 .R11 { background-color: rgba(175, 38, 37, 1); }
+.plantapixi .C14 .R12 { background-color: rgba(49, 49, 49, 1); }
+.plantapixi .C14 .R14 { background-color: rgba(0, 7, 2, 1); }
+.plantapixi .C14 .R15 { background-color: rgba(13, 125, 66, 1); }
+.plantapixi .C14 .R16 { background-color: rgba(13, 123, 65, 1); }
+.plantapixi .C14 .R17 { background-color: rgba(41, 41, 41, 1); }
+.plantapixi .C15 .R2 { background-color: rgba(47, 47, 47, 1); }
+.plantapixi .C15 .R3 { background-color: rgba(229, 229, 229, 1); }
+.plantapixi .C15 .R4 { background-color: rgba(225, 225, 225, 1); }
+.plantapixi .C15 .R5 { background-color: rgba(70, 70, 70, 1); }
+.plantapixi .C15 .R7 { background-color: rgba(71, 71, 71, 1); }
+.plantapixi .C15 .R8 { background-color: rgba(175, 38, 37, 1); }
+.plantapixi .C15 .R9 { background-color: rgba(177, 39, 38, 1); }
+.plantapixi .C15 .R10 { background-color: rgba(68, 69, 69, 1); }
+.plantapixi .C15 .R11 { background-color: rgba(71, 71, 71, 1); }
+.plantapixi .C15 .R14 { background-color: rgba(69, 70, 70, 1); }
+.plantapixi .C15 .R15 { background-color: rgba(12, 122, 64, 1); }
+.plantapixi .C15 .R16 { background-color: rgba(17, 121, 65, 1); }
+.plantapixi .C15 .R17 { background-color: rgba(80, 80, 80, 1); }
+.plantapixi .C16 .R2 { background-color: rgba(69, 69, 69, 1); }
+.plantapixi .C16 .R3 { background-color: rgba(222, 222, 222, 1); }
+.plantapixi .C16 .R4 { background-color: rgba(68, 68, 68, 1); }
+.plantapixi .C16 .R8 { background-color: rgba(52, 52, 52, 1); }
+.plantapixi .C16 .R9 { background-color: rgba(53, 53, 53, 1); }
+.plantapixi .C16 .R15 { background-color: rgba(52, 52, 52, 1); }
+.plantapixi .C16 .R16 { background-color: rgba(69, 69, 69, 1); }
+.plantapixi .C17 .R3 { background-color: rgba(69, 69, 69, 1); }
+.plantapixi{
+    animation: movimiento 6s infinite;
+}
+@keyframes movimiento {
+    0%{}
+    50%{
+        transform: translateX(1024px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+@keyframes ojo {
+    0%{}
+    10%{}
+}
